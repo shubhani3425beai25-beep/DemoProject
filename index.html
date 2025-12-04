@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>light box animation</title>
+  <style>
+    body{
+      text-align: center;
+    }
+    a img{
+      height: 40vh;
+      width: 20vw;
+      transition: transform 0.2s ease;
+    }
+    a img:hover{
+      transform: scale(1.1);
+    }
+    .lightbox{
+      background-color: rgba(0,0,0,0.8);
+      position: absolute;
+      height: 100vh;
+      width: 100vw;
+      top:0;
+      left:0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.8s ease;
+
+    }
+    .lightbox img{
+      height: 40%;
+      width: 20%;
+    }
+    .lightbox:target{
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .close{
+      position: absolute;
+      top:0;
+      left:0;
+      height:100%;
+      width:100%;
+    }
+  </style>
+</head>
+<body>
+  <a href="#img1"><img src="https://img.freepik.com/premium-vector/instagram-logo-icon_1273375-1177.jpg?semt=ais_hybrid&w=740&q=80" alt="insta"></a>
+  <a href="#img2"><img src="https://img.freepik.com/premium-vector/facebook-logo-vector-facebook-official-logo-vector-facebook-logo-illustrator_1002350-1803.jpg?semt=ais_hybrid&w=740&q=80" alt="fb"></a>
+  <a href="#img3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-C3Dn1hNShNMAnGh4Ge6zqkoVwMGDOAceg&s" alt="twitter"></a>
+  <a href="#img4"><img src="https://png.pngtree.com/element_our/png_detail/20181011/whatsapp-social-media-icon-design-template-vector-png_127011.png" alt="whatsapp"></a>
+  <a href="#img5"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-wY79b6NNeHIWXtpLlLLKtAipj80Ch0Yaw&s" alt="pinterest"></a>
+  <a href="#img6"><img src="https://static.vecteezy.com/system/resources/previews/020/336/373/non_2x/netflix-logo-netflix-icon-free-free-vector.jpg" alt="netflix"></a>
+  <a href="#img7"><img src="https://images.seeklogo.com/logo-png/27/1/snapchat-logo-png_seeklogo-272745.png" alt="snapchat"></a>
+  <a href="#img8"><img src="https://i.pinimg.com/736x/ab/72/9d/ab729ddb8bd3a3870d1845952a37f3da.jpg" alt="h&m"></a>
+  <a href="#img9"><img src="https://www.logo.wine/a/logo/Spotify/Spotify-Icon-Logo.wine.svg" alt="spotify"></a>
+
+  <div class="lightbox" id="img1">
+    <a href="#" class="close"></a>
+    <img src="https://img.freepik.com/premium-vector/instagram-logo-icon_1273375-1177.jpg?semt=ais_hybrid&w=740&q=80" alt="insta">
+  </div>
+  <div class="lightbox" id="img2">
+    <a href="#" class="close"></a>
+    <img src="https://img.freepik.com/premium-vector/facebook-logo-vector-facebook-official-logo-vector-facebook-logo-illustrator_1002350-1803.jpg?semt=ais_hybrid&w=740&q=80" alt="fb">
+  </div>
+  <div class="lightbox" id="img3">
+    <a href="#" class="close"> </a>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-C3Dn1hNShNMAnGh4Ge6zqkoVwMGDOAceg&s" alt="twitter">
+  </div>
+   <div class="lightbox" id="img4">
+    <a href="#" class="close"> </a>
+    <img src="https://png.pngtree.com/element_our/png_detail/20181011/whatsapp-social-media-icon-design-template-vector-png_127011.png" alt="whatsapp">
+  </div>
+  <div class="lightbox" id="img5">
+    <a href="#" class="close"> </a>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-wY79b6NNeHIWXtpLlLLKtAipj80Ch0Yaw&s" alt="pinterest">
+  </div>
+    <div class="lightbox" id="img6">
+    <a href="#" class="close"> </a>
+    <img src="https://static.vecteezy.com/system/resources/previews/020/336/373/non_2x/netflix-logo-netflix-icon-free-free-vector.jpg" alt="netflix">
+  </div>
+  <div class="lightbox" id="img7">
+    <a href="#" class="close"> </a>
+    <img src="https://images.seeklogo.com/logo-png/27/1/snapchat-logo-png_seeklogo-272745.png" alt="snapchat">
+  </div>
+   <div class="lightbox" id="img8">
+    <a href="#" class="close"> </a>
+    <img src="https://i.pinimg.com/736x/ab/72/9d/ab729ddb8bd3a3870d1845952a37f3da.jpg" alt="h&m">
+  </div>
+  <div class="lightbox" id="img9">
+    <a href="#" class="close"> </a>
+    <img src="https://www.logo.wine/a/logo/Spotify/Spotify-Icon-Logo.wine.svg" alt="spotify">
+  </div>
+</body>
+</html>
